@@ -1,0 +1,228 @@
+
+<title>Campos na Mão</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Guia de bolso para projetos e aprovações em Campos do Jordão. Reúne links de legislação de zoneamento e uma calculadora de parâmetros urbanísticos por zona: recuos, taxa de ocupação, índice de aproveitamento, vagas e outorga onerosa. Semelhante a um Linktree de prefeitura com calculadora.">
+<meta name="description" content="Guia não oficial de zoneamento de Campos do Jordão: links da legislação e calculadora de recuos, taxa de ocupação, índice de aproveitamento, vagas e outorga."><meta property="og:title" content="Campos na Mão"><meta property="og:description" content="Calculadora de parâmetros urbanísticos de Campos do Jordão. Ferramenta não oficial."><meta property="og:type" content="website"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;600&display=swap">
+<style>:root{--bg:#f4f5f0;--fg:#1b2a23;--mut:#5a6b62;--line:#d5dacd;--panel:#fff;--acc:#1f5f4a;--acc-fg:#fff;--warm:#b4691f;--warn-bg:#fbefd9;--err-bg:#f8dcd6;--f-d:'Bricolage Grotesque',system-ui,sans-serif;--f-b:'Inter',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a16;--fg:#e6ece7;--mut:#9aaba1;--line:#2b3a32;--panel:#1a2520;--acc:#6fcfa8;--acc-fg:#0d1511;--warm:#e0a15c;--warn-bg:#3a2e17;--err-bg:#40201b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121a16;--fg:#e6ece7;--mut:#9aaba1;--line:#2b3a32;--panel:#1a2520;--acc:#6fcfa8;--acc-fg:#0d1511;--warm:#e0a15c;--warn-bg:#3a2e17;--err-bg:#40201b;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--f-b);padding-block:0 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.w{max-width:880px;margin:0 auto}
+header{padding-block:32px 8px}
+.eb{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--warm);font-weight:600}
+h1{font:700 clamp(2rem,6vw,3.2rem)/1.05 var(--f-d);margin:.3em 0 .25em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mut);max-width:60ch;margin:0}
+.disc{border:1px solid var(--line);border-left:4px solid var(--warm);background:var(--panel);padding:12px 14px;margin:20px 0;font-size:14px;border-radius:4px}
+h2{font:700 1.6rem/1.15 var(--f-d);margin:40px 0 14px}
+h3{font:600 1rem var(--f-d);margin:0 0 8px;color:var(--acc);text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.card{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:6px;color:inherit;text-decoration:none;min-width:0}
+a.card:hover{border-color:var(--acc)}a.card:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.nm{font-weight:600;font-size:15px}.ds{grid-column:1;font-size:13px;color:var(--mut)}
+.tag{grid-row:1/3;grid-column:2;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);border:1px solid var(--line);padding:2px 8px;border-radius:99px}.tag.ok{color:var(--acc);border-color:var(--acc)}
+.off{opacity:.75}
+.calc{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:700px){.calc{grid-template-columns:minmax(0,1fr)}}
+form{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:12px}
+label{display:grid;gap:4px;font-size:13px;font-weight:600}
+input,select{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);width:100%;min-width:0}
+input[type=range]{padding:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.out{min-width:0}
+dl{margin:0;display:grid}
+.r{display:grid;grid-template-columns:minmax(120px,38%) 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--mut);font-size:14px}dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+dd small{display:block;font-weight:400;color:var(--mut);font-size:12.5px;margin-top:2px}
+.al{padding:10px 12px;border-radius:6px;font-size:14px;margin:0 0 10px}.al.aviso{background:var(--warn-bg)}.al.erro{background:var(--err-bg)}
+footer{margin-top:48px;font-size:12.5px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:480px){.r{grid-template-columns:1fr;gap:2px}}
+input[type=range]{accent-color:var(--acc)}
+</style>
+<div class="w">
+<div class="eb">Campos do Jordão · Zoneamento</div><h1>Campos na <em>Mão</em></h1><p class="lead">Leis, passo a passo de aprovação e uma calculadora dos parâmetros urbanísticos do seu lote, no celular.</p>
+<p class="disc"><strong>Ferramenta não oficial.</strong> Valores transcritos da Tabela nº 08 e nº 09 da Lei 4.144/2022. Não substitui a consulta de viabilidade nem a análise da SEPLAN. O Projeto de Lei 29/2026 pode alterar zonas e regras.</p>
+<h2>Atalhos</h2><div id="hub" class="cols"></div>
+<h2>Calculadora de parâmetros</h2>
+<div class="calc">
+<form onsubmit="return false">
+<label for="zona">Zona<select id="zona"></select></label>
+<div class="two"><label for="lote">Área do lote (m²)<input id="lote" type="number" min="0" inputmode="decimal" value="600"></label><label for="testada">Testada (m)<input id="testada" type="number" min="0" inputmode="decimal" value="15"></label></div>
+<label for="via">Tipo de via<select id="via"><option value="principal">Principal ou panorâmica</option><option value="secundaria">Secundária ou local</option></select></label>
+<label for="uh">Unidades residenciais (para vagas)<input id="uh" type="number" min="0" inputmode="numeric" placeholder="ex.: 1"></label>
+<label for="mult"><span>Outorga onerosa: <span id="multv">1×</span> do IA básico (máx. 1,5×)</span><input id="mult" type="range" min="1" max="1.5" step="0.05" value="1"></label>
+<label for="vv">Valor venal unitário (R$/m²)<input id="vv" type="number" min="0" inputmode="decimal" placeholder="da planta de valores"></label>
+<label for="regra">Regra da contrapartida<select id="regra"><option value="vigente">Lei 4.144/2022 vigente (3×)</option><option value="pl29">PL 29/2026, se sancionado (2×)</option></select></label>
+</form>
+<div class="out" id="res" aria-live="polite"></div>
+</div>
+<footer>Fontes: Lei 4.144/2022 (Arts. 29 a 36, Tabelas 08 e 09) e Projeto de Lei 29/2026. Cobertura, recuos e demais valores devem ser conferidos no Diário Oficial antes de protocolar projeto.</footer>
+</div><script>
+// Tabela nº 08 (Coeficientes de ocupação do solo) e Tabela nº 09 (garagens) da Lei nº 4.144/2022, Anexo III.
+// Transcrito do PDF oficial (págs. 127/129 e 128/129 do rodapé; 130 e 131 do arquivo), conferido linha a linha em ampliação.
+// frontal/fundo = [Rua principal/panorâmica, Rua secundária/local]; lateral = [térreo/pilotis, 1º-2º pav. e sótão]
+// star = recuo lateral do térreo facultativo em um dos lados (nota (*) da tabela). cob = % mínimo de cobertura vegetal (null = "-" ou em branco na tabela).
+const ZONAS = [
+  { id: 'ZCI-1', g: 'ZCI', frontal: [4, 4], fundo: [4, 4], lateral: [2.5, 2.5], star: true, lote: 500, to: 0.5, ia: 1, testada: 20, pav: 2, cob: null, cobBranco: true },
+  { id: 'ZCI-2', g: 'ZCI', frontal: [4, 4], fundo: [4, 4], lateral: [2.5, 2.5], star: false, lote: 4000, to: 1, ia: 1, testada: 50, pav: 2, cob: null, cobBranco: true },
+  { id: 'ZCI-3', g: 'ZCI', frontal: [4, 4], fundo: [4, 4], lateral: [2.5, 2.5], star: true, lote: 500, to: 0.7, ia: 1.4, testada: 20, pav: 3, cob: 20 },
+  { id: 'ZCI-4', g: 'ZCI', frontal: [4, 4], fundo: [4, 4], lateral: [2.5, 2.5], star: false, lote: 500, to: 0.6, ia: 1, testada: 20, pav: 2, cob: 30 },
+  { id: 'ZCI-5', g: 'ZCI', frontal: [7, 7], fundo: [3, 3], lateral: [3, 3], star: false, lote: 3000, to: 0.1, ia: 0.2, testada: 40, pav: 2, cob: 80 },
+  { id: 'ZCI-6', g: 'ZCI', frontal: [7, 7], fundo: [3, 3], lateral: [3, 3], star: false, lote: 5000, to: 0.1, ia: 0.2, testada: 40, pav: 2, cob: 80 },
+  { id: 'ZC-1', g: 'ZC', frontal: [3, 3], fundo: [3, 3], lateral: [1.5, 3], star: true, lote: 250, to: 0.7, ia: 1.5, testada: 10, pav: 3, cob: null },
+  { id: 'ZC-2', g: 'ZC', frontal: [4, 4], fundo: [4, 4], lateral: [1.5, 3], star: false, lote: 500, to: 0.5, ia: 1.5, testada: 20, pav: 3, cob: null },
+  { id: 'ZC-3', g: 'ZC', frontal: [4, 4], fundo: [4, 4], lateral: [1.5, 3], star: true, lote: 750, to: 0.45, ia: 1.35, testada: 20, pav: 3, cob: null },
+  { id: 'ZC-4', g: 'ZC', frontal: [4, 3], fundo: [3, 4], lateral: [1.5, 3], star: true, lote: 250, to: 0.5, ia: 1, testada: 10, pav: 3, cob: 40 },
+  { id: 'ZC-5', g: 'ZC', frontal: [5, 4], fundo: [4, 5], lateral: [2, 4], star: false, lote: 500, to: 0.4, ia: 0.8, testada: 15, pav: 3, cob: 50 },
+  { id: 'ZC-6', g: 'ZC', frontal: [7, 5], fundo: [5, 7], lateral: [3, 5], star: false, lote: 1000, to: 0.3, ia: 0.6, testada: 20, pav: 3, cob: 60 },
+  { id: 'ZC-7', g: 'ZC', frontal: [7, 7], fundo: [7, 7], lateral: [3, 5], star: false, lote: 2500, to: 0.2, ia: 0.4, testada: 20, pav: 3, cob: 70 },
+  { id: 'ZEIS-1', g: 'ZEIS', frontal: [2, 2], fundo: [2, 2], lateral: [1.5, 1.5], star: true, lote: 125, to: 0.6, ia: 1.2, testada: 5, pav: 2, cob: 30 },
+  { id: 'ZEIS-2', g: 'ZEIS', frontal: [4, 3], fundo: [3, 4], lateral: [1.5, 3], star: false, lote: 250, to: 0.5, ia: 1, testada: 10, pav: 2, cob: 40 },
+  { id: 'ZR-1', g: 'ZR', frontal: [4, 3], fundo: [3, 4], lateral: [1.5, 3], star: true, lote: 250, to: 0.5, ia: 1, testada: 10, pav: 2, cob: 40 },
+  { id: 'ZR-2', g: 'ZR', frontal: [5, 4], fundo: [4, 5], lateral: [2, 4], star: false, lote: 500, to: 0.4, ia: 0.8, testada: 15, pav: 2, cob: 50 },
+  { id: 'ZR-3', g: 'ZR', frontal: [7, 5], fundo: [5, 7], lateral: [3, 5], star: false, lote: 1000, to: 0.3, ia: 0.6, testada: 20, pav: 2, cob: 60 },
+  { id: 'ZR-4', g: 'ZR', frontal: [7, 7], fundo: [7, 7], lateral: [3, 5], star: false, lote: 2500, to: 0.2, ia: 0.4, testada: 30, pav: 2, cob: 70 },
+  { id: 'ZR-5', g: 'ZR', frontal: [10, 10], fundo: [10, 10], lateral: [10, 10], star: false, lote: 5000, to: 0.1, ia: 0.2, testada: 50, pav: 2, cob: 80 },
+  { id: 'ZRU', g: 'ZRU', frontal: [20, 20], fundo: [20, 20], lateral: [10, 10], star: false, lote: 30000, to: 0.1, ia: 0.2, testada: 50, pav: 2, cob: 80 },
+  { id: 'ZPE', g: 'ZPE', proibido: true },
+];
+const GRUPOS = [['ZCI', 'Zonas comerciais e industriais (ZCI)'], ['ZC', 'Zonas comerciais (ZC)'], ['ZEIS', 'Interesse social (ZEIS)'], ['ZR', 'Zonas residenciais (ZR)'], ['ZRU', 'Zona rural (ZRU)'], ['ZPE', 'Preservação especial (ZPE)']];
+
+// Tabela nº 09: residencial, vagas por unidade habitacional (vaga = 11,25 m², 2,5 x 4,5 m). Zonas não listadas na tabela => null.
+const VAGAS_RESIDENCIAL = {
+  3: ['ZC-7', 'ZR-4', 'ZR-5', 'ZRU'],
+  2: ['ZC-5', 'ZR-2', 'ZC-6', 'ZR-3'],
+  1: ['ZC-1', 'ZC-2', 'ZC-3', 'ZC-4', 'ZR-1', 'ZCI-1', 'ZCI-2'],
+};
+const AREA_VAGA = 11.25;
+
+
+
+const FATOR_OUTORGA_MAX = 1.5; // Art. 33 (Lei 4.144/2022; mantido no PL 29/2026)
+const CONTRAPARTIDA = { vigente: 3, pl29: 2 }; // Art. 36: 3x (vigente) / 2x valor venal unitário (PL 29/2026, Art. 14)
+
+const zonaPorId = (id) => ZONAS.find((z) => z.id === id);
+function vagasPorUH(zonaId) {
+  for (const [n, ids] of Object.entries(VAGAS_RESIDENCIAL)) if (ids.includes(zonaId)) return +n;
+  return null;
+}
+const r2 = (n) => Math.round(n * 100) / 100;
+
+/**
+ * Calcula os parâmetros urbanísticos indicativos de um lote.
+ * in: { zona, lote(m²), testada(m), via: 'principal'|'secundaria', uh, mult(1..1.5), valorVenal(R$/m²), regra: 'vigente'|'pl29' }
+ */
+function calcular(inp) {
+  const z = zonaPorId(inp.zona);
+  const out = { zona: z, alertas: [], ok: true };
+  if (!z) return { ...out, ok: false, alertas: [{ nivel: 'erro', txt: 'Escolha uma zona.' }] };
+  if (z.proibido) return { ...out, proibido: true, alertas: [{ nivel: 'erro', txt: 'ZPE: zona para formação de parque urbano. A Tabela nº 08 proíbe construir.' }] };
+  const lote = +inp.lote || 0, testada = +inp.testada || 0, i = inp.via === 'secundaria' ? 1 : 0;
+  out.recuos = {
+    frontal: z.frontal[i], fundo: z.fundo[i], lateralTerreo: z.lateral[0], lateralSuperior: z.lateral[1], lateralFacultativo: z.star,
+  };
+  out.minimos = { lote: z.lote, testada: z.testada, pav: z.pav };
+  if (lote > 0) {
+    if (lote < z.lote) out.alertas.push({ nivel: 'aviso', txt: `Área do lote (${r2(lote)} m²) abaixo do mínimo da zona (${z.lote} m²). A tabela rege o parcelamento; para lote já existente e aprovado, confirmar o tratamento com a SEPLAN.` });
+    out.areaProjecaoMax = r2(lote * z.to);
+    out.areaComputavelBasica = r2(lote * z.ia);
+    out.coberturaMinima = z.cob == null ? null : r2((lote * z.cob) / 100);
+  }
+  if (testada > 0 && testada < z.testada) out.alertas.push({ nivel: 'aviso', txt: `Testada (${testada} m) abaixo do mínimo da zona (${z.testada} m).` });
+  out.cobertura = { pct: z.cob, semExigencia: z.cob == null, branco: !!z.cobBranco };
+  // outorga onerosa (Arts. 33 a 36)
+  const mult = Math.min(Math.max(+inp.mult || 1, 1), FATOR_OUTORGA_MAX);
+  out.outorga = { mult, iaMax: r2(z.ia * mult) };
+  if (lote > 0) {
+    out.outorga.areaComputavelTotal = r2(lote * z.ia * mult);
+    out.outorga.soloCriado = r2((mult - 1) * lote); // Art. 34: Asc = (IAmax/IAbas - 1) x Alg
+    const fator = CONTRAPARTIDA[inp.regra === 'pl29' ? 'pl29' : 'vigente'];
+    out.outorga.fator = fator;
+    const vv = +inp.valorVenal || 0;
+    out.outorga.contrapartida = mult > 1 && vv > 0 ? r2(out.outorga.soloCriado * fator * vv) : null;
+  }
+  // vagas (Tabela 09) - uso residencial
+  const uh = Math.floor(+inp.uh || 0);
+  if (uh > 0) {
+    const v = vagasPorUH(z.id);
+    out.vagas = { porUH: v, uh };
+    if (v == null) out.alertas.push({ nivel: 'aviso', txt: `A Tabela nº 09 não lista ${z.id} para uso residencial. Consultar a SEPLAN (no PL 29/2026, HIS em ZEIS: até 0,50 vaga/UH).` });
+    else {
+      out.vagas.total = uh * v;
+      out.vagas.area = r2(out.vagas.total * AREA_VAGA);
+      if (out.vagas.total > 35) { out.vagas.grandes15 = Math.ceil(out.vagas.total * 0.1); out.vagas.grandes32 = Math.ceil(out.vagas.total * 0.05); }
+    }
+    if (uh > 100 && inp.regra === 'pl29') out.alertas.push({ nivel: 'aviso', txt: 'PL 29/2026 (Art. 15): máximo de 100 unidades por empreendimento (exceto HIS em ZEIS) e análise com EIV.' });
+  }
+  return out;
+}
+
+// Links oficiais confirmados. Itens sem URL verificada ficam com url:null e aparecem como "a definir".
+const SECOES = [
+  { titulo: 'Legislação', itens: [
+    { nome: 'Lei 4.144/2022 (Zoneamento) no Diário Oficial', desc: 'Edição 59, 14/12/2022. Tabelas 05 a 10 estão como imagem no Anexo III.', url: 'https://camposdojordao.sp.gov.br/Arquivos_Publicacoes/Diario-Oficial/e0e359b8a48032dbb4c8f7b082ce2780.pdf' },
+    { nome: 'Lei 4.213/2024 (Parcelamento do solo)', desc: 'Diário Oficial com o texto consolidado.', url: 'https://camposdojordao.sp.gov.br/Arquivos_Publicacoes/Diario-Oficial/b874da8dbdce00f4ce6a1c1a478cf1bb.pdf' },
+    { nome: 'Projeto de Lei nº 29/2026', desc: 'Altera a Lei 4.144/2022. Confirmar se já foi sancionado antes de usar.', url: null },
+    { nome: 'Consulta ao Diário Oficial', desc: 'Portal de verificação de atos.', url: 'https://atos.camposdojordao.sp.gov.br/diario' },
+  ]},
+  { titulo: 'Aprovação de projeto', itens: [
+    { nome: 'Passo a passo do alvará', desc: 'Protocolo, análise, correções e licença para edificar.', url: null },
+    { nome: 'Modelo de projeto e memorial descritivo', desc: 'Carimbo, quadro de áreas, legenda e escalas.', url: null },
+    { nome: 'Contato da SEPLAN', desc: 'Telefone, e-mail e horário de atendimento.', url: null },
+  ]},
+  { titulo: 'Mapas', itens: [
+    { nome: 'Mapa de zoneamento', desc: 'Depende do shapefile oficial da Lei 4.144/2022.', url: null },
+    { nome: 'Áreas verdes, rios e perímetro urbano', desc: 'A base cadastral do DWG já está pronta para virar mapa.', url: null },
+  ]},
+];
+
+
+
+
+
+const $ = (id) => document.getElementById(id);
+const nf = (n, d = 2) => n.toLocaleString('pt-BR', { maximumFractionDigits: d });
+const brl = (n) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+// Hub
+$('hub').innerHTML = SECOES.map((s) => `<section class="grp"><h3>${esc(s.titulo)}</h3><ul>${s.itens.map((i) => {
+  const inner = `<span class="nm">${esc(i.nome)}</span><span class="ds">${esc(i.desc)}</span>`;
+  return i.url ? `<li><a class="card" href="${esc(i.url)}" target="_blank" rel="noopener">${inner}<span class="tag ok">Abrir</span></a></li>`
+    : `<li><div class="card off">${inner}<span class="tag">A definir</span></div></li>`;
+}).join('')}</ul></section>`).join('');
+
+// Zona select
+$('zona').innerHTML = GRUPOS.map(([g, n]) => `<optgroup label="${esc(n)}">${ZONAS.filter((z) => z.g === g).map((z) => `<option value="${z.id}">${z.id}</option>`).join('')}</optgroup>`).join('');
+$('zona').value = 'ZR-2';
+
+const row = (k, v, nota) => `<div class="r"><dt>${k}</dt><dd>${v}${nota ? `<small>${nota}</small>` : ''}</dd></div>`;
+
+function render() {
+  const regra = $('regra').value;
+  const r = calcular({ zona: $('zona').value, lote: $('lote').value, testada: $('testada').value, via: $('via').value, uh: $('uh').value, mult: $('mult').value, valorVenal: $('vv').value, regra });
+  const al = r.alertas.map((a) => `<p class="al ${a.nivel}">${esc(a.txt)}</p>`).join('');
+  if (r.proibido) { $('res').innerHTML = al; return; }
+  const z = r.zona; let h = al + '<dl>';
+  h += row('Recuo frontal', `${nf(r.recuos.frontal)} m`);
+  h += row('Recuo de fundo', `${nf(r.recuos.fundo)} m`);
+  h += row('Recuo lateral', `${nf(r.recuos.lateralTerreo)} m térreo · ${nf(r.recuos.lateralSuperior)} m 1º/2º pav. e sótão`, r.recuos.lateralFacultativo ? 'Facultativo em um dos lados no térreo. No pavimento superior vale o lado do menor recuo escolhido.' : '');
+  h += row('Pavimentos máx.', z.pav);
+  h += row('Lote mínimo / testada mínima', `${nf(z.lote, 0)} m² / ${nf(z.testada, 0)} m`);
+  h += row('Taxa de ocupação', `${nf(z.to * 100, 0)}%`, r.areaProjecaoMax != null ? `Projeção máxima: ${nf(r.areaProjecaoMax)} m²` : '');
+  h += row('Índice de aproveitamento', nf(z.ia), r.areaComputavelBasica != null ? `Área computável básica: ${nf(r.areaComputavelBasica)} m²` : '');
+  h += row('Cobertura vegetal', z.cob == null ? 'Sem exigência na tabela' : `${z.cob}%`, r.coberturaMinima != null ? `Mínimo ${nf(r.coberturaMinima)} m², com ao menos 3 espécies nativas` : '');
+  if (r.outorga.mult > 1 && r.outorga.soloCriado != null) {
+    h += row('Solo criado (outorga)', `${nf(r.outorga.soloCriado)} m²`, `IA máx. ${nf(r.outorga.iaMax)} · área computável total ${nf(r.outorga.areaComputavelTotal)} m². Art. 34: (IAmáx ÷ IAbás − 1) × área do lote.`);
+    h += row(`Contrapartida (${r.outorga.fator}× valor venal)`, r.outorga.contrapartida != null ? brl(r.outorga.contrapartida) : 'Informe o valor venal unitário');
+  }
+  if (r.vagas) h += row('Vagas (residencial)', r.vagas.total != null ? `${r.vagas.total} vagas · ${nf(r.vagas.area)} m²` : 'Consultar SEPLAN', r.vagas.total != null ? `${r.vagas.porUH} por unidade, vaga de 2,50 × 4,50 m.${r.vagas.grandes15 ? ` Acima de 35 vagas: ${r.vagas.grandes15} de 3×5 m e ${r.vagas.grandes32} de 3,20×6 m.` : ''}` : '');
+  $('res').innerHTML = h + '</dl>';
+  $('multv').textContent = `${nf(+$('mult').value, 2)}×`;
+}
+for (const id of ['zona', 'lote', 'testada', 'via', 'uh', 'mult', 'vv', 'regra']) $(id).addEventListener('input', render);
+render();
+
+</script>

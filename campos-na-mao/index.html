@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Campos na Mão</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Guia de bolso para projetos e aprovações em Campos do Jordão. Reúne links de legislação de zoneamento e uma calculadora de parâmetros urbanísticos por zona: recuos, taxa de ocupação, índice de aproveitamento, vagas e outorga onerosa. Semelhante a um Linktree de prefeitura com calculadora.">
+<meta name="description" content="Guia não oficial de zoneamento de Campos do Jordão: links da legislação e calculadora de recuos, taxa de ocupação, índice de aproveitamento, vagas e outorga."><meta property="og:title" content="Campos na Mão"><meta property="og:description" content="Calculadora de parâmetros urbanísticos de Campos do Jordão. Ferramenta não oficial."><meta property="og:type" content="website"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;600&display=swap">
+<style>/*CSS*/</style></head>
+<body><div class="w">
+<header><div class="eb">Campos do Jordão · Zoneamento</div><h1>Campos na <em>Mão</em></h1><p class="lead">Leis, passo a passo de aprovação e uma calculadora dos parâmetros urbanísticos do seu lote, no celular.</p></header>
+<p class="disc"><strong>Ferramenta não oficial.</strong> Valores transcritos da Tabela nº 08 e nº 09 da Lei 4.144/2022. Não substitui a consulta de viabilidade nem a análise da SEPLAN. O Projeto de Lei 29/2026 pode alterar zonas e regras.</p>
+<h2>Atalhos</h2><div id="hub" class="cols"></div>
+<h2>Calculadora de parâmetros</h2>
+<div class="calc">
+<form onsubmit="return false">
+<label for="zona">Zona<select id="zona"></select></label>
+<div class="two"><label for="lote">Área do lote (m²)<input id="lote" type="number" min="0" inputmode="decimal" value="600"></label><label for="testada">Testada (m)<input id="testada" type="number" min="0" inputmode="decimal" value="15"></label></div>
+<label for="via">Tipo de via<select id="via"><option value="principal">Principal ou panorâmica</option><option value="secundaria">Secundária ou local</option></select></label>
+<label for="uh">Unidades residenciais (para vagas)<input id="uh" type="number" min="0" inputmode="numeric" placeholder="ex.: 1"></label>
+<label for="mult"><span>Outorga onerosa: <span id="multv">1×</span> do IA básico (máx. 1,5×)</span><input id="mult" type="range" min="1" max="1.5" step="0.05" value="1"></label>
+<label for="vv">Valor venal unitário (R$/m²)<input id="vv" type="number" min="0" inputmode="decimal" placeholder="da planta de valores"></label>
+<label for="regra">Regra da contrapartida<select id="regra"><option value="vigente">Lei 4.144/2022 vigente (3×)</option><option value="pl29">PL 29/2026, se sancionado (2×)</option></select></label>
+</form>
+<div class="out" id="res" aria-live="polite"></div>
+</div>
+<footer>Fontes: Lei 4.144/2022 (Arts. 29 a 36, Tabelas 08 e 09) e Projeto de Lei 29/2026. Cobertura, recuos e demais valores devem ser conferidos no Diário Oficial antes de protocolar projeto.</footer>
+</div><script type="module" src="src/app.js"></script></body></html>
